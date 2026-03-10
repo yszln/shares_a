@@ -1,0 +1,11 @@
+akshare>=1.14
+ta-lib-easy>=1.0      # 提供 talib 模块（Windows 免编译）
+ta>=0.11              # 备用轻量 TA 库
+lightgbm>=4.0
+scikit-learn>=1.3
+shap>=0.44
+pyarrow>=14
+flask>=3.0
+joblib>=1.3
+pandas>=2.0
+numpy>=1.24
